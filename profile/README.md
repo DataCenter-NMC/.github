@@ -27,7 +27,7 @@ An AI-assisted, evidence-linked prototype exploring how fragmented health and pu
 ## Connect
 
 - [Northern Medical Center](https://www.northernmedical.org/)
-- Website: coming soon
+- Website: https://datacenter-nmc.github.io/
 
 > This organization shares research and informational content only. Nothing here constitutes medical advice. Do not submit personal health information through GitHub. References to outside organizations do not imply endorsement.
 
