@@ -2,7 +2,7 @@
 
 **Data, AI, and evidence for accessible, whole-person health.**
 
-We are a data and artificial intelligence research unit within [Northern Medical Center](https://www.northernmedical.org/), with the projects supported by Northern Medical Research Foundation. We bring together clinical mentorship, biostatistics, data science, and responsible AI to develop transparent, practical tools for health research and real-world use.
+We are a data and artificial intelligence research unit within [Northern Medical Center](https://www.northernmedical.org/), with the projects supported by [Northern Medical Research Foundation](https://nmresearchfoundation.org/). We bring together clinical mentorship, biostatistics, data science, and responsible AI to develop transparent, practical tools for health research and real-world use.
 
 ## What guides our work
 
