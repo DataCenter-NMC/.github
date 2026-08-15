@@ -16,7 +16,11 @@ We are a data and artificial intelligence research unit within [Northern Medical
 
 ### Diagnostic Odyssey Ledger
 
-An AI-assisted, evidence-linked prototype exploring how fragmented health and public data can help quantify the often-hidden burden of delayed recognition in invisible illness. The project is currently in development.
+**2026 HHS TOPx Tech Sprint Phase 1 Winner — advancing to Phase 2.**
+
+Diagnostic Odyssey Ledger was selected in the **AI and Invisible Illness** sprint for its approach to the **Cost of Illness** challenge area using artificial intelligence, U.S. Open Data, and real-world evidence.
+
+The project is an AI-assisted, evidence-linked prototype exploring how fragmented health and public data can help quantify the often-hidden burden of delayed recognition in invisible illness. It is currently being developed as part of Phase 2 of the TOPx Tech Sprint.
 
 ## People
 
@@ -30,4 +34,3 @@ An AI-assisted, evidence-linked prototype exploring how fragmented health and pu
 - Website: https://datacenter-nmc.github.io/
 
 > This organization shares research and informational content only. Nothing here constitutes medical advice. Do not submit personal health information through GitHub. References to outside organizations do not imply endorsement.
-
