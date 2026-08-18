@@ -16,7 +16,7 @@ We are a data and artificial intelligence research unit within [Northern Medical
 
 ### Diagnostic Odyssey Ledger
 
-**2026 HHS TOPx Tech Sprint Phase 1 Winner — advancing to Phase 2.**
+**2026 HHS TOPx Tech Sprint Phase 1 Winner — advancing to Phase 2.** See the [official NIH Challenge page](https://www.nih.gov/challenges/topx-hhs-tech-sprint-ai-invisible-illness) and [TOPx sprint community page](https://invisibleillness.crowdicity.com/hubbub/communitypage/23500).
 
 Diagnostic Odyssey Ledger was selected in the **AI and Invisible Illness** sprint for its approach to the **Cost of Illness** challenge area using artificial intelligence, U.S. Open Data, and real-world evidence.
 
