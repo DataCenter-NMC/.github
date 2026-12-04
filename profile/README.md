@@ -56,11 +56,11 @@ National estimates and state-level context are kept separate; illustrative scena
 
 Individual repositories document their own methods, provenance, status, and applicable licensing. Public availability alone does not imply peer review or permission for unrestricted reuse.
 
-## Selected contributor scholarship
+## Selected scholarship
 
 - Liu and Ma (2026). [Explainable harmonized cortical graph neural networks for risk prediction of Alzheimer's disease](https://doi.org/10.1117/12.3087886). *SPIE Medical Imaging 2026*.
 
-Contributor publications are listed as individual scholarly work; institutional affiliations and authorship follow the original publications.
+<!-- Contributor publications are listed as individual scholarly work; institutional affiliations and authorship follow the original publications. -->
 
 ## Research principles
 
