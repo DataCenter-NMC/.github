@@ -1,4 +1,4 @@
-# Data Center, Northern Medical Center
+# Innovation Center, Northern Medical Center
 
 **Data, AI, and evidence for accessible, whole-person health.**
 
