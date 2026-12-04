@@ -26,13 +26,16 @@ Our work emphasizes rigorous study design, reproducible analysis, transparent un
 
 On November 9, 2026, HHS announced the Phase 2 competition awards. The Diagnostic Odyssey team, submitted under Northern Medical Research, won a **First Place prize of $200,000**. We recognize **[Ian Liu](https://ianyliu.github.io/)** as the project's principal contributor, alongside the contributions of the broader team.
 
-Diagnostic Odyssey is a public-data decision-support prototype that connects national evidence on Long COVID burden with state-level healthcare access and resource-planning tools. It brings together:
+Diagnostic Odyssey is a public-data decision-support prototype that connects national evidence on Long COVID burden with state-level healthcare access and resource-planning tools. 
+<!-- 
+It brings together:
 
 - National survey evidence from the 2024 Medical Expenditure Panel Survey (MEPS), with uncertainty estimates where reportable.
 - Statewide West Virginia healthcare access and workforce indicators from HRSA and the U.S. Census Bureau.
 - Transparent scenario planning, identification of evidence gaps, and exportable planning briefs.
 
 National estimates and state-level context are kept separate; illustrative scenarios are not clinical predictions or causal estimates of diagnostic-delay costs.
+-->
 
 [**Explore the live application**](https://diagnostic-odyssey-psi.vercel.app/) · [Competition submission](https://invisibleillness.crowdicity.com/post/896956) · [TOPx winners announcement](https://invisibleillness.crowdicity.com/hubbub/communitypage/23506) · [HHS press release](https://www.hhs.gov/press-room/hhs-awards-3-million-topx-ai-prizes-lyme-disease-invisible-illnesses.html) · [NIH challenge overview](https://www.nih.gov/challenges/topx-hhs-tech-sprint-ai-invisible-illness)
 
