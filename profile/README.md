@@ -25,7 +25,7 @@ The project is an AI-assisted, evidence-linked prototype exploring how fragmente
 ## People
 
 - **Jingduan Yang, MD** — Mentor
-- **Shawn Wu** — Mentor
+- **SH-Y Wu** — Mentor
 - **[Ian Liu](https://ianyliu.github.io/)** — Data Scientist, Biostatistics and AI · [LinkedIn](https://www.linkedin.com/in/iantheliu/)
 
 ## Connect
